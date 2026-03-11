@@ -2,7 +2,7 @@ name: SonarQube
 on:
   push:
     branches:
-      - main
+      - - test/scenario3_setup
   pull_request:
     types: [opened, synchronize, reopened]
 jobs:
